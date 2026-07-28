@@ -9,7 +9,7 @@ This repository is intentionally small and secret-free. It gives AI agents a sta
 MyPlanner may give an agent a paste-ready prompt:
 
 ```text
-$skill-installer install https://github.com/JayRemedy/myplanner-agent-skill/tree/main/skills/myplanner
+$skill-installer install https://github.com/jvx/myplanner-agent-skill/tree/main/skills/myplanner
 myplanner_token: plnr_...
 ```
 
@@ -31,11 +31,11 @@ Examples by runtime:
 
 - Hermes Agent:
   ```bash
-  hermes skills install https://raw.githubusercontent.com/JayRemedy/myplanner-agent-skill/main/skills/myplanner/SKILL.md --name myplanner
+  hermes skills install https://raw.githubusercontent.com/jvx/myplanner-agent-skill/main/skills/myplanner/SKILL.md --name myplanner
   hermes -s myplanner
   ```
   Or in an active Hermes session: `/skill myplanner`
-- Codex: invoke `$skill-installer` with the exact GitHub directory URL `https://github.com/JayRemedy/myplanner-agent-skill/tree/main/skills/myplanner`.
+- Codex: invoke `$skill-installer` with the exact GitHub directory URL `https://github.com/jvx/myplanner-agent-skill/tree/main/skills/myplanner`.
 - Other agents: use the runtime's normal installer for the canonical `skills/myplanner` directory. After install, verify list visibility. Verify the token through the first useful API request.
 - If an agent has no skill system: read `skills/myplanner/SKILL.md`, follow Setup and Discovery Workflow, then call the REST API directly.
 
@@ -44,7 +44,7 @@ Examples by runtime:
 Do not commit tokens. MyPlanner may give an agent a paste-ready prompt like:
 
 ```text
-$skill-installer install https://github.com/JayRemedy/myplanner-agent-skill/tree/main/skills/myplanner
+$skill-installer install https://github.com/jvx/myplanner-agent-skill/tree/main/skills/myplanner
 myplanner_token: plnr_...
 ```
 
