@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires HTTPS access to myplanner.dev and either Python 3, curl, or an authenticated HTTP request tool.
 metadata:
   version: "1.6.0"
-  author: "JayRemedy"
+  author: "jvx"
   aliases: "myplanner, Myplanner"
   preferred_slash_command: "/MyPlanner"
   hermes:
@@ -42,7 +42,7 @@ Focus is a server-enforced status/group invariant, not merely a visual group nam
 MyPlanner may give you a paste-ready install prompt like:
 
 ```text
-$skill-installer install https://github.com/JayRemedy/myplanner-agent-skill/tree/main/skills/myplanner
+$skill-installer install https://github.com/jvx/myplanner-agent-skill/tree/main/skills/myplanner
 myplanner_token: plnr_...
 ```
 
